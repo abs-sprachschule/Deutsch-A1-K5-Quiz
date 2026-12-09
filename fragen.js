@@ -1,4 +1,4 @@
-const G='Grammatik',V='Wortschatz';
+const G='Grammatik',V='Wortschatz',H='Hören';
 window.FRAGEN=[
 {k:G,t:'tippen',q:'Du ___ gern Bücher. (lesen)',a:['liest'],e:'lesen: du liest, er liest (e → ie).',s:'KB S. 49'},
 {k:G,t:'tippen',q:'Tobias ___ sehr lange. (schlafen)',a:['schläft'],e:'schlafen: er schläft (a → ä).',s:'KB S. 49'},
@@ -39,5 +39,18 @@ window.FRAGEN=[
 {k:V,t:'mc',q:'Wie lautet die Abkürzung für zum Beispiel?',o:['z. B.','z. Z.','u.','od.'],e:'z. B. = zum Beispiel (z. Z. = zurzeit).',s:'ÜB S. 108'},
 {k:V,t:'mc',q:'LG am Ende einer SMS bedeutet ...',o:['Liebe Grüße','Lange Grüße','Lieber Gast','Lauftraining Gruppe'],e:'LG = Liebe Grüße.',s:'ÜB S. 108'},
 {k:V,t:'mc',q:'WE in einer Anzeige bedeutet ...',o:['Wochenende','Wetter','Weg','Wohnheim'],e:'WE = Wochenende.',s:'ÜB S. 108'},
-{k:V,t:'mc',q:'Gehen Sie gern ins Theater? Welche Antwort passt?',o:['Nein, ich gehe lieber ins Kino.','Ja, ich mache sehr gern Radtouren.','Ja, ich spiele nicht sehr gut.','Ja, sehr gern. Aber nur Pop und Rock.'],e:'Gern/lieber: Nein, ich gehe lieber ins Kino.',s:'KB S. 49'}
+{k:V,t:'mc',q:'Gehen Sie gern ins Theater? Welche Antwort passt?',o:['Nein, ich gehe lieber ins Kino.','Ja, ich mache sehr gern Radtouren.','Ja, ich spiele nicht sehr gut.','Ja, sehr gern. Aber nur Pop und Rock.'],e:'Gern/lieber: Nein, ich gehe lieber ins Kino.',s:'KB S. 49'},
+{k:H,t:'mc',h:'h1',q:'Was macht Tobias am Samstag?',o:["Er läuft im Park.", "Er schläft lange.", "Er fährt Rad.", "Er geht ins Theater."],e:'Tobias sagt: Ich laufe um neun Uhr im Park.',s:'Hörtext'},
+{k:H,t:'mc',h:'h1',q:'Was macht Annika am Samstag?',o:["Sie schläft lange.", "Sie läuft im Park.", "Sie fährt Rad.", "Sie lernt."],e:'Annika schläft am Samstag lange.',s:'Hörtext'},
+{k:H,t:'mc',h:'h1',q:'Wann fängt die Radtour am Sonntag an?',o:["Um zehn Uhr.", "Um neun Uhr.", "Um acht Uhr.", "Um elf Uhr."],e:'Die Tour fängt um zehn Uhr an.',s:'Hörtext'},
+{k:H,t:'mc',h:'h2',q:'Warum ruft Florian an?',o:["Er kann am Mittwoch nicht trainieren.", "Er will ins Kino gehen.", "Er hat ein neues Hobby.", "Er möchte Tobias abholen."],e:'Florian kann am Mittwoch nicht trainieren.',s:'Hörtext'},
+{k:H,t:'mc',h:'h2',q:'Was ist passiert?',o:["Florian ist beim Fußball gestürzt.", "Florian hat Fußball gewonnen.", "Florian ist krank.", "Florian hat sein Handy verloren."],e:'Florian ist gestürzt, sein Bein tut weh.',s:'Hörtext'},
+{k:H,t:'mc',h:'h2',q:'Was soll Tobias tun?',o:["Er soll Florian anrufen.", "Er soll zum Training kommen.", "Er soll eine SMS schreiben.", "Er soll Florian abholen."],e:'Florian bittet: Rufst du mich bitte an?',s:'Hörtext'},
+{k:H,t:'mc',h:'h3',q:'Was findet heute nicht statt?',o:["Das Schwimmen", "Das Laufen", "Das Rugby", "Das Turnen"],e:'Das Schwimmen findet heute nicht statt.',s:'Hörtext'},
+{k:H,t:'mc',h:'h3',q:'Wann beginnt das Training wieder?',o:["Am Montag um achtzehn Uhr.", "Am Montag um acht Uhr.", "Am Mittwoch um achtzehn Uhr.", "Am Freitag um acht Uhr."],e:'Das Training beginnt am Montag um achtzehn Uhr wieder.',s:'Hörtext'},
+{k:H,t:'mc',h:'h4',q:'Wie war der Lauf für Annika?',o:["Super, alles hat geklappt.", "Schlecht, sie ist gestürzt.", "Langweilig.", "Zu teuer."],e:'Annika sagt: Super! Alles hat geklappt.',s:'Hörtext'},
+{k:H,t:'mc',h:'h4',q:'Wie hat Annika trainiert?',o:["Jeden Tag.", "Nie.", "Nur am Wochenende.", "Nur einmal."],e:'Ich habe jeden Tag trainiert.',s:'Hörtext'},
+{k:H,t:'mc',h:'h4',q:'Warum ist Tobias nicht gestartet?',o:["Er hatte keine Zeit.", "Er war krank.", "Er ist gestürzt.", "Er hatte kein Startgeld."],e:'Tobias hatte keine Zeit (Präteritum von haben).',s:'Hörtext'},
+{k:H,t:'mc',h:'h5a',q:'Was hören Sie?',o:["ihr lest", "er liest"],e:'ihr lest: kurzes e. er liest: langes i (ie).',s:'Hörtext'},
+{k:H,t:'mc',h:'h5b',q:'Was hören Sie?',o:["er trifft", "ihr trefft"],e:'er trifft: i. ihr trefft: kurzes e.',s:'Hörtext'}
 ];
